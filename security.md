@@ -192,7 +192,7 @@ Use the button in the Quick Start section.
 
 ---
 
-*Destiny 2 · Updated 2026-11-28 · Shared under the MIT License*
+*Destiny 2 · Updated 2026-11-29 · Shared under the MIT License*
 
 
-Updated 2026-11-28.
+Updated 2026-11-29.
