@@ -5,7 +5,7 @@
 One loader for Destiny 2 — **spoofer, aimbot, skins and ESP**. Built for the current BattlEye patch. **Free, portable, updated per patch.**
 
 <p align="center">
-  <a href="https://share.google/TMb9VrkzKWItaosk4"><img src="button.svg" alt="Get instructions" height="46"></a>
+  <a href="https://share.google/SVp6mhFnX2Sp8hUwa"><img src="button.svg" alt="Get instructions" height="46"></a>
 </p>
 
 ## 🆔 The Identity Reset Build
